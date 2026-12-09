@@ -1,0 +1,6 @@
+{
+  "name": "SciVerse - Vũ trụ Khoa học",
+  "description": "Vũ trụ khoa học tương tác đỉnh cao với mô phỏng thí nghiệm trực quan, bách khoa toàn thư, công cụ tra cứu công thức hóa lý, phòng lab sáng chế robot, hệ sinh học, quỹ đạo hành tinh và hệ thống xếp hạng tích lũy XP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
